@@ -1,0 +1,12 @@
+{
+  "name": "venueloop",
+  "private": true,
+  "workspaces": ["apps/*"],
+  "scripts": {
+    "dev:web": "npm run dev -w @venueloop/web",
+    "dev:api": "npm run dev -w @venueloop/api",
+    "db:push": "npm run db:push -w @venueloop/api",
+    "seed:tenant": "npm run seed:tenant -w @venueloop/api",
+    "build": "npm run build --workspaces --if-present"
+  }
+}
